@@ -1,0 +1,35 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Test Results & Reports
+allure-results/
+allure-report/
+.allure/
+
+# Visual Testing
+tests/visual-regression/actual/*.png
+tests/visual-regression/diffs/*.png
+
+# Commit baselines to track intentional UI changes
+# tests/visual-regression/baselines/*.png
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env.local
+.env.*.local
+
+# TypeScript
+dist/
+
+# IDE
+.vscode/
+.idea/
